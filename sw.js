@@ -1,5 +1,5 @@
-const CACHE = "calme-713c5e3ddd1d";
-const FILES = ["./","./apple-touch-icon.png","./assets/index-BeYV02lg.css","./assets/index-DSG7mY84.js","./cities.tsv","./icon-192.png","./icon-512-maskable.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const CACHE = "calme-6de5d872e898";
+const FILES = ["./","./apple-touch-icon.png","./assets/index-Bs1y0dyq.js","./assets/index-DJMMlZWN.css","./cities.tsv","./icon-192.png","./icon-512-maskable.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {
